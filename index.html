@@ -458,8 +458,8 @@
         <span class="photo-cue-ring"></span>
     </button>
 
-    <!-- Full-Height Main Gameplay Layout Wrapper (z-40 so #game-hud inside it stays clickable above #choices-overlay at z-30) -->
-    <div class="w-full h-full flex flex-col justify-between relative z-40 pointer-events-none">
+    <!-- Full-Height Main Gameplay Layout Wrapper (no stacking context so #game-hud stays above #choices-overlay) -->
+    <div class="w-full h-full flex flex-col justify-between relative pointer-events-none">
 
         <!-- Top HUD Bar (Affection Stats & System Controls) -->
         <header id="game-hud" class="relative z-50 flex flex-wrap items-center justify-between px-3 py-2.5 sm:px-6 sm:py-3.5 bg-gradient-to-b from-[#090712]/90 via-[#090712]/55 to-transparent pointer-events-auto hidden">
@@ -485,7 +485,7 @@
 
         <!-- Visual Novel Dialogue Box -->
         <footer id="dialogue-footer" class="relative z-20 w-full max-w-5xl mx-auto px-3 pb-3.5 sm:px-6 sm:pb-6 pointer-events-auto hidden">
-            <div id="dialogue-box" onclick="advanceDialogue()" class="vn-textbox px-6 py-5 sm:px-9 sm:py-6 cursor-pointer min-h-[150px] sm:min-h-[175px] flex flex-col justify-between transition hover:border-[#e5c985]">
+            <div id="dialogue-box" onclick="advanceDialogue()" class="vn-textbox px-6 py-[clamp(12px,2.9vh,24px)] sm:px-9 cursor-pointer min-h-[clamp(120px,21vh,175px)] flex flex-col justify-between transition hover:border-[#e5c985]">
 
                 <!-- Ornamental Gold Corner Flourishes -->
                 <svg class="ornate-corner tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2">
@@ -516,7 +516,7 @@
 
                 <!-- Dialogue / Narration Text Area -->
                 <div class="mt-2 sm:mt-2.5">
-                    <p id="dialogue-text" class="font-story text-lg sm:text-[22px] leading-relaxed text-[#f4eee1] tracking-wide"></p>
+                    <p id="dialogue-text" class="font-story text-[clamp(15px,2.6vh,22px)] leading-relaxed text-[#f4eee1] tracking-wide"></p>
                 </div>
 
                 <!-- Bottom Indicator & SFX Cue -->
@@ -535,9 +535,9 @@
         <p id="world-notification-text" class="font-story italic text-base sm:text-lg text-[#f4eee1] tracking-wide drop-shadow"></p>
     </div>
 
-    <!-- Choices Overlay (z-30: above #stage-area at z-10 so choices are clickable, below #game-hud at z-50) -->
-    <div id="choices-overlay" class="fixed inset-0 z-30 flex flex-col items-center justify-center bg-[#090712]/55 backdrop-blur-[1px] px-4 hidden">
-        <div class="w-full max-w-xl">
+    <!-- Choices Overlay (z-[45]: above dialogue box at z-20 and sprites at z-10, below #game-hud at z-50) -->
+    <div id="choices-overlay" class="fixed inset-0 z-[45] flex flex-col items-center justify-center bg-[#090712]/55 backdrop-blur-[1px] px-4 pt-16 pb-6 overflow-y-auto hidden">
+        <div class="w-full max-w-xl my-auto">
             <div class="text-center mb-3">
                 <span id="choices-heading" class="font-fantasy text-xs uppercase tracking-[0.28em] text-[#e5c985] drop-shadow">✦ Choose Your Path ✦</span>
             </div>
