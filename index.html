@@ -712,7 +712,7 @@
 
             <div class="space-y-4">
                 <!-- Character Affection Visibility Setting (OFF by default) -->
-                <div class="parchment-card p-4 flex items-center justify-between gap-4">
+                <div id="setting-affection-card" class="parchment-card p-4 flex items-center justify-between gap-4">
                     <div>
                         <div id="setting-affection-title" class="font-fantasy text-sm font-semibold text-[#f4eee1] tracking-wide">Show Character Affection</div>
                         <p id="setting-affection-desc" class="font-story text-sm text-[#e7dcc6]/80 mt-0.5 leading-snug">
@@ -1088,7 +1088,7 @@
 
         // Player Game State
         let gameState = {
-            mc_name: "Nano",
+            mc_name: "Player",
             currentSceneId: null,
             lineQueue: [],      // Array of [speaker, text, optionalExpression, optionalAnimation] tuples for current scene/branch
             lineIndex: 0,
@@ -1771,7 +1771,7 @@
                 document.getElementById('game-subtitle').textContent = t.interactiveVisualNovel;
             }
 
-            const defaultPlayerName = meta.default_player_name || "Nano";
+            const defaultPlayerName = meta.default_player_name || "Player";
             document.getElementById('player-name-input').value = defaultPlayerName;
 
             const playerNameSection = document.getElementById('player-name-section');
@@ -1796,10 +1796,20 @@
             updateStatsHUD();
         }
 
+        function getCharacterSpritePath(charId, expression) {
+            const folderName = String(charId).toLowerCase();
+            const charDef = storyData?.characters?.[charId];
+            if (charDef && typeof charDef.skin_var === "string" && charDef.skin_var.trim().length > 0) {
+                const skinVar = charDef.skin_var.trim();
+                const skinVal = gameState.variables[skinVar] !== undefined ? gameState.variables[skinVar] : 1;
+                return `assets/characters/${folderName}/${skinVal}/${expression}.png`;
+            }
+            return `assets/characters/${folderName}/${expression}.png`;
+        }
+
         function preloadSpriteImage(charId, expression) {
             if (!charId || !expression) return;
-            const folderName = String(charId).toLowerCase();
-            const spritePath = `assets/characters/${folderName}/${expression}.png`;
+            const spritePath = getCharacterSpritePath(charId, expression);
             if (preloadedSpriteUrls.has(spritePath)) return;
 
             const loader = new Image();
@@ -1995,7 +2005,7 @@
             }
 
             const nameInput = document.getElementById('player-name-input').value.trim();
-            const defaultName = storyData.game?.default_player_name || "Nano";
+            const defaultName = storyData.game?.default_player_name || "Player";
 
             // Reset state variables from JSON initial definitions (silent initialization)
             const initialVars = {};
@@ -2556,6 +2566,9 @@
             if (scene.effects) {
                 applyEffects(scene.effects, true);
             }
+            if (scene.set) {
+                applySetVariables(scene.set, true);
+            }
 
             // 3. Update HUD Chapter & Title
             const t = getUiStrings();
@@ -2954,6 +2967,9 @@
             if (choice.effects) {
                 applyEffects(choice.effects, true);
             }
+            if (choice.set) {
+                applySetVariables(choice.set, true);
+            }
 
             if (choice.extra_lines && choice.extra_lines.length > 0) {
                 scene._choicesResolved = true;
@@ -2989,6 +3005,42 @@
                 // 2. Variable value actually changed (newVal !== previousVal)
                 // 3. Metadata marks category === "world_progression" and show_change_notification === true
                 if (allowNotifications && newVal !== previousVal && def?.display) {
+                    const disp = def.display;
+                    if (disp.category === "world_progression" && disp.show_change_notification === true) {
+                        const rawMsg = typeof disp.notification_text === "string" ? disp.notification_text.trim() : "";
+                        const messageToDisplay = rawMsg.length > 0
+                            ? rawMsg
+                            : getUiStrings().worldNotificationFallback;
+                        triggeredNotifications.push(messageToDisplay);
+                    }
+                }
+            }
+
+            updateStatsHUD();
+
+            if (triggeredNotifications.length > 0) {
+                showWorldNotification(triggeredNotifications.join(" • "));
+            }
+        }
+
+        /**
+         * Directly sets variable values (e.g., for skins or pronouns) and triggers
+         * JSON-driven notifications strictly when a world_progression variable changes value.
+         */
+        function applySetVariables(setMap, allowNotifications = false) {
+            const varDefs = storyData?.game?.variables || {};
+            const triggeredNotifications = [];
+
+            for (const [varName, targetVal] of Object.entries(setMap)) {
+                const def = varDefs[varName];
+                const defaultInitial = typeof def?.initial === "number" ? def.initial : 0;
+                const previousVal = gameState.variables[varName] !== undefined
+                    ? gameState.variables[varName]
+                    : defaultInitial;
+
+                gameState.variables[varName] = targetVal;
+
+                if (allowNotifications && targetVal !== previousVal && def?.display) {
                     const disp = def.display;
                     if (disp.category === "world_progression" && disp.show_change_notification === true) {
                         const rawMsg = typeof disp.notification_text === "string" ? disp.notification_text.trim() : "";
@@ -3322,8 +3374,7 @@
                 const expression = gameState.activeCharacters[charId];
                 const isSpeaking = charId === activeSpeakerId;
                 const displayName = getCharacterDisplayName(charId);
-                const folderName = charId.toLowerCase();
-                const spritePath = `assets/characters/${folderName}/${expression}.png`;
+                const spritePath = getCharacterSpritePath(charId, expression);
                 const anchorPercent = getSpriteAnchorPercent(idx, activeIds.length);
                 const presetAnimation = isSpeaking ? activeAnimation : null;
 
@@ -3370,7 +3421,7 @@
                         ? "neutral"
                         : (availableExpressions[0] || null);
                     const fallbackPath = (fallbackExpression && fallbackExpression !== expression)
-                        ? `assets/characters/${folderName}/${fallbackExpression}.png`
+                        ? getCharacterSpritePath(charId, fallbackExpression)
                         : null;
 
                     const showPlaceholderFallback = () => {
@@ -3510,53 +3561,41 @@
                 </div>
                 <div class="text-center w-full border-t border-[#c9a65b]/30 pt-2">
                     <div class="font-fantasy font-semibold text-sm sm:text-base tracking-wider text-[#f4eee1]">${displayName}</div>
-                    <div class="font-story italic text-[11px] opacity-65 mt-0.5 truncate">assets/characters/${charId.toLowerCase()}/${expression}.png</div>
+                    <div class="font-story italic text-[11px] opacity-65 mt-0.5 truncate">${escapeHtml(getCharacterSpritePath(charId, expression))}</div>
                 </div>
             `;
             return card;
         }
 
         /**
-         * Heuristic expression selector based on dialogue punctuation and keywords
-         */
-        function inferExpression(charId, text) {
-            const available = storyData?.game?.assets?.characters?.[charId] || ["neutral"];
-            const lower = text.toLowerCase();
-
-            const pickIfAvailable = (candidates) => {
-                for (const c of candidates) {
-                    if (available.includes(c)) return c;
-                }
-                return available[0] || "neutral";
-            };
-
-            if (text.includes("?!") || text.includes("!?") || lower.includes("ah!") || lower.includes("huh?") || lower.includes("whoa")) {
-                return pickIfAvailable(["surprised", "embarrassed", "happy"]);
-            }
-            if (lower.includes("sorry") || lower.includes("apolog") || lower.includes("goodbye") || lower.includes("miss you") || lower.includes("lonely") || lower.includes("alone")) {
-                return pickIfAvailable(["sad", "worried", "serious"]);
-            }
-            if (lower.includes("blush") || lower.includes("love you") || lower.includes("fallen in love") || lower.includes("aren!") || lower.includes("lucien...")) {
-                return pickIfAvailable(["embarrassed", "soft_smile", "happy"]);
-            }
-            if (lower.includes("hehe") || lower.includes("hahaha") || lower.includes("of course") || lower.includes("i know")) {
-                return pickIfAvailable(["smug", "happy", "soft_smile"]);
-            }
-            if (lower.includes("danger") || lower.includes("unstable") || lower.includes("draining") || lower.includes("careful") || lower.includes("problem")) {
-                return pickIfAvailable(["serious", "worried"]);
-            }
-            if (text.includes("!") || lower.includes("smile") || lower.includes("wonderful") || lower.includes("beautiful") || lower.includes("happy")) {
-                return pickIfAvailable(["happy", "soft_smile"]);
-            }
-            return pickIfAvailable(["neutral", "soft_smile", "happy"]);
-        }
-
-        /**
-         * Replaces {mc_name} placeholder with chosen heroine name
+         * Replaces {mc_name} and MC pronoun placeholders based on gameState.variables.mc_pronouns
+         * (1 = she/her, 2 = he/him, 3 = they/them)
          */
         function formatDialogueText(raw) {
             if (!raw) return "";
-            return raw.replace(/\{mc_name\}/g, gameState.mc_name);
+            const pronounSetIndex = gameState.variables?.mc_pronouns !== undefined
+                ? Number(gameState.variables.mc_pronouns)
+                : 1;
+            const pronounSets = {
+                1: { he_she: "she", him_her: "her", his_her: "her", his_hers: "hers", himself_herself: "herself" },
+                2: { he_she: "he", him_her: "him", his_her: "his", his_hers: "his", himself_herself: "himself" },
+                3: { he_she: "they", him_her: "them", his_her: "their", his_hers: "theirs", himself_herself: "themself" }
+            };
+            const p = pronounSets[pronounSetIndex] || pronounSets[1];
+            const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+
+            return raw
+                .replace(/\{mc_name\}/g, gameState.mc_name)
+                .replace(/\{he_she\}/g, p.he_she)
+                .replace(/\{He_She\}/g, cap(p.he_she))
+                .replace(/\{him_her\}/g, p.him_her)
+                .replace(/\{Him_Her\}/g, cap(p.him_her))
+                .replace(/\{his_her\}/g, p.his_her)
+                .replace(/\{His_Her\}/g, cap(p.his_her))
+                .replace(/\{his_hers\}/g, p.his_hers)
+                .replace(/\{His_Hers\}/g, cap(p.his_hers))
+                .replace(/\{himself_herself\}/g, p.himself_herself)
+                .replace(/\{Himself_Herself\}/g, cap(p.himself_herself));
         }
 
         /**
@@ -3807,7 +3846,7 @@
             hideWorldNotification();
             clearPhotoCue();
             gameState = {
-                mc_name: parsed.mc_name || (storyData?.game?.default_player_name || "Nano"),
+                mc_name: parsed.mc_name || (storyData?.game?.default_player_name || "Player"),
                 currentSceneId: parsed.currentSceneId,
                 lineQueue: parsed.lineQueue || [],
                 lineIndex: parsed.lineIndex || 0,
@@ -3884,6 +3923,10 @@
                 renderHistoryLog();
             }
             if (modalId === 'settings-modal') {
+                const affectionCard = document.getElementById('setting-affection-card');
+                if (affectionCard) {
+                    affectionCard.classList.toggle('hidden', getEligibleRelationshipVariables().length === 0);
+                }
                 const affectionToggle = document.getElementById('toggle-show-affection');
                 if (affectionToggle) affectionToggle.checked = gameSettings.showCharacterAffection;
                 const audioToggle = document.getElementById('toggle-audio-setting');
