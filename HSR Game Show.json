@@ -1,0 +1,2295 @@
+{
+  "game": {
+    "id": "hsr_game_show",
+    "title": "March 7th's Game Show!",
+    "subtitle": "One stage, five Marches, and no quality control.",
+    "save_prefix": "hsr_march_game_show",
+    "title_music": "moon walker",
+    "title_background": "BG_SHOW_MAIN",
+    "ending_subtitle": "The show may be over, but the memories are staying in the album.",
+    "genre": [
+      "comedy",
+      "slice_of_life",
+      "friendship"
+    ],
+    "language": "en",
+    "format_version": "1.0",
+    "description": "March 7th is hosting a special game show in Herta's Space Station. After an unexpected interruption, the guests scatter into a collection of short, chaotic adventures across the different worlds.",
+    "name_entry": false,
+    "variables": {},
+    "assets": {
+      "backgrounds": {
+        "BG_SHOW_MAIN": "BG_SHOW_MAIN.png",
+        "BG_RATING_STELLE_CAELUS": "BG_RATING_STELLE_CAELUS.png",
+        "BG_RATING_HERTA": "BG_RATING_HERTA.png",
+        "BG_RATING_KAFKA": "BG_RATING_KAFKA.png",
+        "BG_RATING_SAMPO": "BG_RATING_SAMPO.png",
+        "BG_CREW_POSE": "BG_CREW_POSE.png",
+        "BG_CREW_RATING": "BG_CREW_RATING.png",
+        "BG_DOOMSDAY_BEAST": "BG_DOOMSDAY_BEAST.png",
+        "BG_DOOMSDAY_BEAST_2": "BG_DOOMSDAY_BEAST_2.png",
+        "BG_BELOBOG_DRAINED": "BG_BELOBOG_DRAINED.png",
+        "BG_BELOBOG_TAP": "BG_BELOBOG_TAP.png",
+        "BG_BELOBOG_TRIO": "BG_BELOBOG_TRIO.png",
+        "BG_BELOBOG_TRIO_FULL": "BG_BELOBOG_TRIO_FULL.png",
+        "BG_BELOBOG_POSTER": "BG_BELOBOG_POSTER.png",
+        "BG_BELOBOG_OOPS": "BG_BELOBOG_OOPS.png",
+        "BG_LUOFU_FUXUAN": "BG_LUOFU_FUXUAN.png",
+        "BG_LUOFU_GROUP_SELFIE": "BG_LUOFU_GROUP_SELFIE.png",
+        "BG_LUOFU_QINGQUE_NORMAL": "BG_LUOFU_QINGQUE_NORMAL.jpg",
+        "BG_LUOFU_QINGQUE_HAND": "BG_LUOFU_QINGQUE_HAND.jpg",
+        "BG_LUOFU_QINGQUE_LOSING": "BG_LUOFU_QINGQUE_LOSING.jpg",
+        "BG_LUOFU_TINGYUN_WALK": "BG_LUOFU_TINGYUN_WALK.png",
+        "BG_LUOFU_TINGYUN_STAND": "BG_LUOFU_TINGYUN_STAND.png",
+        "BG_LUOFU_TINGYUN_FAKE_DEATH": "BG_LUOFU_TINGYUN_FAKE_DEATH.jpg",
+        "BG_LUOFU_TINGYUN_CENSORED": "BG_LUOFU_TINGYUN_CENSORED.png",
+        "BG_GROCERY_SILVER_WOLF": "BG_GROCERY_SILVER_WOLF.png",
+        "BG_GROCERY_MARCH": "BG_GROCERY_MARCH.png",
+        "BG_BAR_STELLE_FLOOR": "BG_BAR_STELLE_FLOOR.jpg",
+        "BG_BAR_CLEANING": "BG_BAR_CLEANING.jpg",
+        "BG_BAR_SLIDE": "BG_BAR_SLIDE.jpg",
+        "BG_BAR_CLOCKIE": "BG_BAR_CLOCKIE.jpg",
+        "BG_BAR_DRINK_CAES": "BG_BAR_DRINK_CAES.jpg",
+        "BG_BAR_TRASH_DRINK": "BG_BAR_TRASH_DRINK.jpg",
+        "BG_ACHERON_MAP": "BG_ACHERON_MAP.png",
+        "BG_ACHERON_SURPRISED": "BG_ACHERON_SURPRISED.png",
+        "BG_ACHERON_BLACK_SWAN": "BG_ACHERON_BLACK_SWAN.png",
+        "BG_ACHERON_GLASS": "BG_ACHERON_GLASS.png",
+        "BG_TOPAZ_JADE_DRINK": "BG_TOPAZ_JADE_DRINK.png",
+        "BG_TOPAZ_ARGUMENT": "BG_TOPAZ_ARGUMENT.png",
+        "BG_TOPAZ_NOTICE": "BG_TOPAZ_NOTICE.png",
+        "BG_TOPAZ_COWER": "BG_TOPAZ_COWER.png",
+        "BG_TOPAZ_LASSO": "BG_TOPAZ_LASSO.png",
+        "BG_TOPAZ_JADE_INTERVENE": "BG_TOPAZ_JADE_INTERVENE.png",
+        "BG_TOPAZ_DRINK_OFFER": "BG_TOPAZ_DRINK_OFFER.png",
+        "BG_TOPAZ_SIGH": "BG_TOPAZ_SIGH.png",
+        "BG_PROMO_AVENTURINE": "BG_PROMO_AVENTURINE.png",
+        "BG_PROMO_RATIO": "BG_PROMO_RATIO.png",
+        "BG_PROMO_SINGING": "BG_PROMO_SINGING.png",
+        "BG_PROMO_SINGING_REACTION": "BG_PROMO_SINGING_REACTION.png",
+        "BG_PROMO_GALLAGHER_MISHA": "BG_PROMO_GALLAGHER_MISHA.png",
+        "BG_PROMO_FIREFLY": "BG_PROMO_FIREFLY.png",
+        "BG_SUNDAY_DRINK": "BG_SUNDAY_DRINK.png",
+        "BG_SUNDAY_CHUG": "BG_SUNDAY_CHUG.png",
+        "BG_SUNDAY_EMPTY": "BG_SUNDAY_EMPTY.png",
+        "BG_SUNDAY_ASLEEP": "BG_SUNDAY_ASLEEP.png",
+        "BG_SUNDAY_ROBIN": "BG_SUNDAY_ROBIN.png",
+        "BG_ROBIN_BIRD": "BG_ROBIN_BIRD.png"
+      },
+      "photos": {
+        "LUOFU_FUXUAN": {
+          "title": "An Unexpected Encounter",
+          "image": "LUOFU_FUXUAN.jpg",
+          "save_to_gallery": true
+        },
+        "LUOFU_GROUP_SELFIE": {
+          "title": "Luofu Selfie!",
+          "image": "LUOFU_GROUP_SELFIE.jpg",
+          "save_to_gallery": true
+        },
+        "LUOFU_QINGQUE_LOSING": {
+          "title": "A Gambler's Misfortune",
+          "bg_image": "BG_LUOFU_QINGQUE_LOSING",
+          "save_to_gallery": true
+        },
+        "PROMO_AVENTURINE": {
+          "title": "Aventurine's Good Side",
+          "bg_image": "BG_PROMO_AVENTURINE",
+          "save_to_gallery": true
+        },
+        "PROMO_RATIO": {
+          "title": "A Very Intellectual Advertisement",
+          "bg_image": "BG_PROMO_RATIO",
+          "save_to_gallery": true
+        },
+        "PROMO_SINGING": {
+          "title": "The Galaxy's Best Duet",
+          "bg_image": "BG_PROMO_SINGING",
+          "save_to_gallery": true
+        },
+        "PROMO_GALLAGHER_MISHA": {
+          "title": "Two More Happy Customers",
+          "bg_image": "BG_PROMO_GALLAGHER_MISHA",
+          "save_to_gallery": true
+        },
+        "SUNDAY_EMPTY": {
+          "title": "Bottoms Up, Sunday",
+          "bg_image": "BG_SUNDAY_EMPTY",
+          "save_to_gallery": true
+        }
+      },
+      "characters": {
+        "MARCH": [
+          "trimarch"
+        ],
+        "PELA": [
+          "pela",
+          "ghost"
+        ],
+        "BRONYA": [
+          "bronya",
+          "ghost"
+        ],
+        "GEPARD": [
+          "gepard",
+          "ghost"
+        ],
+        "HOODIE_MARCH": [
+          "10",
+          "neg100",
+          "10flower"
+        ],
+        "HAT_MARCH": [
+          "10",
+          "2"
+        ],
+        "MUSTACHE_MARCH": [
+          "10",
+          "7"
+        ]
+      },
+      "music": [
+        "yukei yesterday",
+        "moon walker",
+        "space walk",
+        "dawn of disaster",
+        "streets abuzz",
+        "lustrous moonlight",
+        "got a date",
+        "stranger than paradise",
+        "if i can stop one heart from breaking encore",
+        "nobility of time"
+      ],
+      "sound_effects": [
+        "tap",
+        "camera_shutter1",
+        "camera_shutter2",
+        "camera_shutter_multiple",
+        "perfect_rate",
+        "good_rate",
+        "neutral_rate",
+        "bad_rate",
+        "crash",
+        "censor",
+        "counter_whoosh",
+        "ambush",
+        "trash_slop_pour",
+        "paper_shove",
+        "record",
+        "record_off",
+        "mic_feedback",
+        "glass_crack"
+      ]
+    }
+  },
+  "characters": {
+    "MARCH": {
+      "display_name": "March 7th",
+      "role": "LI",
+      "display": false,
+      "description": "An energetic and expressive member of the Astral Express who loves photography and making memories. This role is used only to organize her ending in the gallery; the story is friendship-focused."
+    },
+    "HOST_MARCH": {
+      "display_name": "Host March",
+      "role": "friend",
+      "display": false
+    },
+    "MUSTACHE_MARCH": {
+      "display_name": "Mustache March",
+      "role": "friend",
+      "display": false
+    },
+    "HAT_MARCH": {
+      "display_name": "Baseball-Cap March",
+      "role": "friend",
+      "display": false
+    },
+    "HOODIE_MARCH": {
+      "display_name": "Hoodie March",
+      "role": "friend",
+      "display": false
+    },
+    "DAN_HENG": {
+      "display_name": "Dan Heng",
+      "role": "friend",
+      "display": false
+    },
+    "WELT": {
+      "display_name": "Welt",
+      "role": "friend",
+      "display": false
+    },
+    "HIMEKO": {
+      "display_name": "Himeko",
+      "role": "friend",
+      "display": false
+    },
+    "DOOMSDAY_BEAST": {
+      "display_name": "Doomsday Beast",
+      "role": "other",
+      "display": false
+    },
+    "STELLE": {
+      "display_name": "Stelle",
+      "role": "LI",
+      "display": false,
+      "description": "The Trailblazer. A frequent partner in the Astral Express crew's unusual adventures. Gallery role only; no romance route."
+    },
+    "CAELUS": {
+      "display_name": "Caelus",
+      "role": "friend",
+      "display": false
+    },
+    "HERTA_PUPPETS": {
+      "display_name": "Herta Puppets",
+      "role": "friend",
+      "display": false
+    },
+    "KAFKA": {
+      "display_name": "Kafka",
+      "role": "friend",
+      "display": false
+    },
+    "SAMPO": {
+      "display_name": "Sampo",
+      "role": "friend",
+      "display": false
+    },
+    "GEPARD": {
+      "display_name": "Gepard",
+      "role": "friend",
+      "display": false
+    },
+    "BRONYA": {
+      "display_name": "Bronya",
+      "role": "friend",
+      "display": false
+    },
+    "PELA": {
+      "display_name": "Pela",
+      "role": "friend",
+      "display": false
+    },
+    "FU_XUAN": {
+      "display_name": "Fu Xuan",
+      "role": "friend",
+      "display": false
+    },
+    "GUINAIFEN": {
+      "display_name": "Guinaifen",
+      "role": "friend",
+      "display": false
+    },
+    "HUOHUO": {
+      "display_name": "Huohuo",
+      "role": "friend",
+      "display": false
+    },
+    "SUSHANG": {
+      "display_name": "Sushang",
+      "role": "friend",
+      "display": false
+    },
+    "QINGQUE": {
+      "display_name": "Qingque",
+      "role": "friend",
+      "display": false
+    },
+    "TINGYUN": {
+      "display_name": "Tingyun",
+      "role": "friend",
+      "display": false
+    },
+    "SILVER_WOLF": {
+      "display_name": "Silver Wolf",
+      "role": "LI",
+      "display": false,
+      "description": "A Stellaron Hunter and elite gamer who treats the universe like a game. Gallery role only; no romance route."
+    },
+    "ACHERON": {
+      "display_name": "Acheron",
+      "role": "LI",
+      "display": false,
+      "description": "A wandering swordswoman whose quiet, distant manner contrasts with her occasional absent-mindedness. Gallery role only; no romance route."
+    },
+    "BLACK_SWAN": {
+      "display_name": "Black Swan",
+      "role": "friend",
+      "display": false
+    },
+    "JADE": {
+      "display_name": "Jade",
+      "role": "friend",
+      "display": false
+    },
+    "TOPAZ": {
+      "display_name": "Topaz",
+      "role": "LI",
+      "display": false,
+      "description": "An IPC senior manager and debt-retrieval specialist. Gallery role only; no romance route."
+    },
+    "AVENTURINE": {
+      "display_name": "Aventurine",
+      "role": "friend",
+      "display": false
+    },
+    "DR_RATIO": {
+      "display_name": "Dr. Ratio",
+      "role": "friend",
+      "display": false
+    },
+    "BOOTHILL": {
+      "display_name": "Boothill",
+      "role": "friend",
+      "display": false
+    },
+    "RAPPA": {
+      "display_name": "Rappa",
+      "role": "friend",
+      "display": false
+    },
+    "GALLAGHER": {
+      "display_name": "Gallagher",
+      "role": "friend",
+      "display": false
+    },
+    "MISHA": {
+      "display_name": "Misha",
+      "role": "friend",
+      "display": false
+    },
+    "FIREFLY": {
+      "display_name": "Firefly",
+      "role": "friend",
+      "display": false
+    },
+    "SUNDAY": {
+      "display_name": "Sunday",
+      "role": "friend",
+      "display": false,
+      "description": "A former leader of the Family on Penacony, currently navigating life beyond his former role. Gallery role only; no romance route."
+    },
+    "ROBIN": {
+      "display_name": "Robin",
+      "role": "LI",
+      "display": false
+    }
+  },
+  "start_scene": "S000",
+  "scenes": [
+    {
+      "id": "S000",
+      "chapter": 0,
+      "title": "Welcome to March's Game Show!",
+      "background": "BG_SHOW_MAIN",
+      "music": "yukei yesterday",
+      "lines": [
+        [
+          "NARRATOR",
+          "Herta Space Station. A stage has been set up for a very special broadcast. The host promised a night of entertainment. The audience has been promised absolutely nothing."
+        ],
+        [
+          "HOST_MARCH",
+          "Helloooo, everyone! Welcome to the first-ever March 7th Game Show! I'm your host, March 7th!"
+        ],
+        [
+          "MUSTACHE_MARCH",
+          "And I'm also March 7th. Obviously."
+        ],
+        [
+          "HAT_MARCH",
+          "We're all March 7th. Keep up."
+        ],
+        [
+          "HOODIE_MARCH",
+          "Can we get to the fun part? I was told there'd be snacks."
+        ]
+      ],
+      "next": "S001"
+    },
+    {
+      "id": "S001",
+      "chapter": 0,
+      "title": "The Audience",
+      "background": "BG_SHOW_MAIN",
+      "music": "yukei yesterday",
+      "lines": [
+        [
+          "NARRATOR",
+          "The real March 7th watches from the audience, surrounded by an unsettling number of alternate versions of herself."
+        ],
+        [
+          "MARCH",
+          "I still don't understand how there are this many of me. And why does one of me have a mustache?"
+        ],
+        [
+          "HOST_MARCH",
+          "Today's first segment is a little game we like to call... Rate That Photo!"
+        ],
+        [
+          "HOST_MARCH",
+          "Our judges will be rating some very important photographs. Their scores are final, completely unbiased, and definitely not influenced by personal grudges."
+        ]
+      ],
+      "next": "S002"
+    },
+    {
+      "id": "S002",
+      "chapter": 0,
+      "title": "A Perfect Ten",
+      "background": "BG_RATING_STELLE_CAELUS",
+      "music": "yukei yesterday",
+      "lines": [
+        [
+          "NARRATOR",
+          "The first photograph appears on the screen: Stelle and Caelus standing together."
+        ],
+        [
+          "SFX",
+          "perfect_rate"
+        ],
+        [
+          "BRONYA",
+          null,
+          true,
+          "ghost"
+        ],
+        [
+          "PELA",
+          null,
+          true,
+          "ghost"
+        ],
+        [
+          "GEPARD",
+          null,
+          true,
+          "ghost"
+        ],
+        [
+          "HOODIE_MARCH",
+          "Awwww! Look at them! A perfect ten. No notes.",
+          true,
+          "10flower",
+          "hop"
+        ],
+        [
+          "HOST_MARCH",
+          "That was immediate. You didn't even think about it."
+        ],
+        [
+          "HOODIE_MARCH",
+          "I don't need to. Next!",
+          true,
+          "10flower"
+        ]
+      ],
+      "next": "S003"
+    },
+    {
+      "id": "S003",
+      "chapter": 0,
+      "title": "A Familiar Face",
+      "background": "BG_RATING_HERTA",
+      "music": "yukei yesterday",
+      "lines": [
+        [
+          "NARRATOR",
+          "The next photograph shows two Herta puppets."
+        ],
+        [
+          "MUSTACHE_MARCH",
+          "Hmm. The composition is strong. The expressions are identical. The overall artistic direction is... unsettling."
+        ],
+        [
+          "SFX",
+          "good_rate"
+        ],
+        [
+          "MUSTACHE_MARCH",
+          null,
+          true,
+          "7"
+        ],
+        [
+          "GEPARD",
+          null,
+          true,
+          "ghost"
+        ],
+        [
+          "MUSTACHE_MARCH",
+          "Seven out of ten.",
+          true,
+          "7",
+          "hop"
+        ],
+        [
+          "HOST_MARCH",
+          "A surprisingly respectable score."
+        ]
+      ],
+      "next": "S004"
+    },
+    {
+      "id": "S004",
+      "chapter": 0,
+      "title": "A Questionable Rating",
+      "background": "BG_RATING_KAFKA",
+      "music": "yukei yesterday",
+      "lines": [
+        [
+          "NARRATOR",
+          "A photograph of Kafka appears."
+        ],
+        [
+          "SFX",
+          "neutral_rate"
+        ],
+        [
+          "GEPARD",
+          null,
+          true,
+          "ghost"
+        ],
+        [
+          "PELA",
+          null,
+          true,
+          "ghost"
+        ],
+        [
+          "HAT_MARCH",
+          "Three.",
+          true,
+          "3",
+          "hop"
+        ],
+        [
+          "HOST_MARCH",
+          "Three?! That's it?"
+        ],
+        [
+          "HAT_MARCH",
+          "I said what I said.",
+          true,
+          "3"
+        ]
+      ],
+      "next": "S005"
+    },
+    {
+      "id": "S005",
+      "chapter": 0,
+      "title": "The Lowest Score",
+      "background": "BG_RATING_SAMPO",
+      "music": "yukei yesterday",
+      "lines": [
+        [
+          "NARRATOR",
+          "The final photograph is of Sampo Koski."
+        ],
+        [
+          "SFX",
+          "bad_rate"
+        ],
+        [
+          "HOODIE_MARCH",
+          "Minus one hundred.",
+          true,
+          "neg100"
+        ],
+        [
+          "HOST_MARCH",
+          "That's not even on the scoring scale!"
+        ],
+        [
+          "HOODIE_MARCH",
+          "Then the scale needs to be fixed.",
+          true,
+          "neg100"
+        ]
+      ],
+      "next": "S006"
+    },
+    {
+      "id": "S006",
+      "chapter": 0,
+      "title": "Special Guests",
+      "background": "BG_CREW_POSE",
+      "music": "space walk",
+      "lines": [
+        [
+          "HOST_MARCH",
+          "And now, please welcome three very special guests from the Astral Express!"
+        ],
+        [
+          "DAN_HENG",
+          "I was told this would be a brief appearance."
+        ],
+        [
+          "WELT",
+          "It seems we've been volunteered for something."
+        ],
+        [
+          "HIMEKO",
+          "Come now. A little participation won't hurt."
+        ]
+      ],
+      "next": "S007"
+    },
+    {
+      "id": "S007",
+      "chapter": 0,
+      "title": "Unanimous Scores",
+      "background": "BG_CREW_POSE",
+      "music": "space walk",
+      "lines": [
+        [
+          "NARRATOR",
+          "Dan Heng, Welt, and Himeko strike their best poses for the judges."
+        ],
+        [
+          "SFX",
+          "perfect_rate"
+        ],
+        [
+          "HOODIE_MARCH",
+          "Ten!",
+          true,
+          "10",
+          "hop"
+        ],
+        [
+          "SFX",
+          "perfect_rate"
+        ],
+        [
+          "HAT_MARCH",
+          "Ten.",
+          true,
+          "10",
+          "hop"
+        ],
+        [
+          "SFX",
+          "perfect_rate"
+        ],
+        [
+          "MUSTACHE_MARCH",
+          "Ten. A distinguished group.",
+          true,
+          "10",
+          "hop"
+        ],
+        [
+          "HOST_MARCH",
+          "A perfect score across the board! Finally, some professionalism."
+        ]
+      ],
+      "next": "S008"
+    },
+    {
+      "id": "S008",
+      "chapter": 0,
+      "title": "Technical Difficulties",
+      "background": "BG_DOOMSDAY_BEAST",
+      "music": "dawn of disaster",
+      "lines": [
+        [
+          "SFX",
+          "crash"
+        ],
+        [
+          "NARRATOR",
+          "A deafening crash interrupts the broadcast. The Doomsday Beast has appeared, and the stage is very much in its way."
+        ],
+        [
+          "HOST_MARCH",
+          "WHAT?! That's not part of the show!"
+        ],
+        [
+          "MARCH",
+          "Everybody move!"
+        ],
+        [
+          "DAN_HENG",
+          "We should split up before this place comes down."
+        ]
+      ],
+      "next": "S009"
+    },
+    {
+      "id": "S009",
+      "chapter": 0,
+      "title": "Where To?",
+      "background": "BG_DOOMSDAY_BEAST_2",
+      "music": "dawn of disaster",
+      "lines": [
+        [
+          "NARRATOR",
+          "The crowd scatters in every direction. Somehow, the show is still broadcasting."
+        ]
+      ],
+      "choices": [
+        {
+          "text": "Follow March 7th. She's already running toward Belobog.",
+          "next": "S010"
+        },
+        {
+          "text": "Head toward the Luofu with March 7th and her camera.",
+          "next": "S020"
+        },
+        {
+          "text": "Duck into the station's Curio storage and grocery area with Silver Wolf.",
+          "next": "S040"
+        },
+        {
+          "text": "Take shelter in Stelle and Caelus's bar on Penacony.",
+          "next": "S050"
+        }
+      ]
+    },
+    {
+      "id": "S010",
+      "chapter": 1,
+      "title": "A Cold Reception",
+      "background": "BG_BELOBOG_DRAINED",
+      "music": "streets abuzz",
+      "lines": [
+        [
+          "NARRATOR",
+          "Belobog. March 7th has somehow made it here, though she looks like she's already used up all her energy for the day."
+        ],
+        [
+          "MARCH",
+          "Ughhh... I knew running away from a giant monster would be tiring, but this is ridiculous."
+        ],
+        [
+          "MARCH",
+          "At least it's quiet here. Maybe I can take a little break before—"
+        ]
+      ],
+      "next": "S011"
+    },
+    {
+      "id": "S011",
+      "chapter": 1,
+      "title": "Someone's There",
+      "background": "BG_BELOBOG_TAP",
+      "music": "streets abuzz",
+      "lines": [
+        [
+          "SFX",
+          "tap"
+        ],
+        [
+          "NARRATOR",
+          "A hand taps her on the shoulder from behind."
+        ],
+        [
+          "MARCH",
+          "Hm? Oh, hello!"
+        ],
+        [
+          "GEPARD",
+          "March 7th. We need to have a word with you."
+        ],
+        [
+          "MARCH",
+          "Oh! Gepard. Hi. What's up?"
+        ]
+      ],
+      "next": "S012"
+    },
+    {
+      "id": "S012",
+      "chapter": 1,
+      "title": "The Authorities",
+      "background": "BG_BELOBOG_TRIO",
+      "music": "streets abuzz",
+      "lines": [
+        [
+          "BRONYA",
+          null,
+          true,
+          "bronya"
+        ],
+        [
+          "PELA",
+          null,
+          true,
+          "pela"
+        ],
+        [
+          "GEPARD",
+          null,
+          true,
+          "gepard"
+        ],
+        [
+          "NARRATOR",
+          "March turns around to find Gepard, Bronya, and Pela standing together."
+        ],
+        [
+          "MARCH",
+          null,
+          true,
+          "trimarch",
+          "shake"
+        ],
+        [
+          "BRONYA",
+          "It's been some time, March 7th.",
+          true,
+          "bronya"
+        ],
+        [
+          "PELA",
+          "We were hoping you could explain something for us.",
+          true,
+          "pela"
+        ],
+        [
+          "MARCH",
+          "That sounds... ominous.",
+          true,
+          "trimarch"
+        ]
+      ],
+      "next": "S013"
+    },
+    {
+      "id": "S013",
+      "chapter": 1,
+      "title": "Wanted",
+      "background": "BG_BELOBOG_POSTER",
+      "music": "streets abuzz",
+      "lines": [
+        [
+          "NARRATOR",
+          "Pela hands March a wanted poster. Her own face is printed on it."
+        ],
+        [
+          "MARCH",
+          "HUH?! Why is my picture on a wanted poster?!"
+        ],
+        [
+          "GEPARD",
+          "It was part of the collection displayed around the Administrative District."
+        ],
+        [
+          "PELA",
+          "The portraits were made by the Silvermane Guards. I believe this one was yours."
+        ],
+        [
+          "MARCH",
+          "You kept it?!"
+        ]
+      ],
+      "next": "END_MARCH_BELOBOG"
+    },
+    {
+      "id": "END_MARCH_BELOBOG",
+      "type": "ending",
+      "chapter": 1,
+      "title": "Caught in 4K",
+      "ending_subtitle": "Some pictures are worth a thousand words, and some are worth an explanation.",
+      "ending_type": "bad",
+      "LI": "MARCH",
+      "background": "BG_BELOBOG_OOPS",
+      "music": "streets abuzz",
+      "ending_background": "BG_BELOBOG_TRIO_FULL",
+      "lines": [
+        [
+          "NARRATOR",
+          "March stares at the poster for a long moment before slowly breaking into an awkward smile."
+        ],
+        [
+          "MARCH",
+          "Hehe... Oops?"
+        ],
+        [
+          "BRONYA",
+          "Would you care to explain?"
+        ],
+        [
+          "MARCH",
+          "Okay, so! In my defense, it was probably a misunderstanding!"
+        ],
+        [
+          "PELA",
+          "That's what everyone says."
+        ],
+        [
+          "GEPARD",
+          "We'll hear you out. Please come with us."
+        ],
+        [
+          "NARRATOR",
+          "March follows them, still trying to figure out whether she should be more worried about the poster or the fact that Pela kept a copy."
+        ]
+      ]
+    },
+    {
+      "id": "S020",
+      "chapter": 1,
+      "title": "Photo Opportunity",
+      "background": "BG_LUOFU_FUXUAN",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "NARRATOR",
+          "On the Xianzhou Luofu, March 7th has recovered enough energy to get back to her favourite activity: taking pictures."
+        ],
+        [
+          "MARCH",
+          "Fu Xuan! Perfect timing. I'm collecting photos for my album. Can I take one of you?"
+        ],
+        [
+          "FU_XUAN",
+          "You have arrived at a rather inconvenient moment."
+        ],
+        [
+          "MARCH",
+          "So... that's a yes?"
+        ],
+        [
+          "FU_XUAN",
+          "I did not say that. But make it quick."
+        ],
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "PHOTO",
+          "LUOFU_FUXUAN",
+          "display"
+        ]
+      ],
+      "next": "S021"
+    },
+    {
+      "id": "S021",
+      "chapter": 1,
+      "title": "Camera Hijacking",
+      "background": "BG_LUOFU_GROUP_SELFIE",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "NARRATOR",
+          "A little later, March runs into Guinaifen, Huohuo, and Sushang."
+        ],
+        [
+          "GUINAIFEN",
+          "March! Are you taking pictures? We should get one together!"
+        ],
+        [
+          "HUOHUO",
+          "O-oh, um... I don't really know how to pose..."
+        ],
+        [
+          "MARCH",
+          "Don't worry! Just smile!"
+        ],
+        [
+          "SUSHANG",
+          "Here, let me help! I know a great angle!"
+        ],
+        [
+          "NARRATOR",
+          "Before March can react, Sushang has taken the camera and turned it toward herself and the others."
+        ],
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "PHOTO",
+          "LUOFU_GROUP_SELFIE",
+          "display"
+        ]
+      ],
+      "next": "S022"
+    },
+    {
+      "id": "S022",
+      "chapter": 1,
+      "title": "A Qingque Portrait",
+      "background": "BG_LUOFU_QINGQUE_NORMAL",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "NARRATOR",
+          "Next on March's photography tour: Qingque."
+        ],
+        [
+          "SFX",
+          "camera_shutter2"
+        ],
+        [
+          "MARCH",
+          "Qingque! Hold still. This one's going in my album."
+        ],
+        [
+          "QINGQUE",
+          "Sure, sure. Just don't make me stand around too long. I have a very important appointment with my break."
+        ],
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "MARCH",
+          "You mean your work?"
+        ],
+        [
+          "QINGQUE",
+          "I know what I said."
+        ]
+      ],
+      "next": "S023"
+    },
+    {
+      "id": "S023",
+      "chapter": 1,
+      "title": "The Winning Hand",
+      "background": "BG_LUOFU_QINGQUE_HAND",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "NARRATOR",
+          "March takes another picture, this time of Qingque's mahjong hand."
+        ],
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "MARCH",
+          "Ooh! This looks impressive. Is this a winning hand?"
+        ],
+        [
+          "QINGQUE",
+          "It could be. If the universe is kind to me."
+        ],
+        [
+          "MARCH",
+          "And if it isn't?"
+        ],
+        [
+          "QINGQUE",
+          "Then I was never playing for money."
+        ]
+      ],
+      "next": "S024"
+    },
+    {
+      "id": "S024",
+      "chapter": 1,
+      "title": "A Crushing Defeat",
+      "background": "BG_LUOFU_QINGQUE_LOSING",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "NARRATOR",
+          "A few rounds later, Qingque's luck takes a turn for the worse."
+        ],
+        [
+          "QINGQUE",
+          "No... No, no, no. How did I lose again?"
+        ],
+        [
+          "MARCH",
+          "Wait! Don't move! This is a great photo!"
+        ],
+        [
+          "QINGQUE",
+          "March! Have some compassion!"
+        ],
+        [
+          "MARCH",
+          "I'm preserving history!"
+        ],
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "PHOTO",
+          "LUOFU_QINGQUE_LOSING",
+          "display"
+        ]
+      ],
+      "next": "S025"
+    },
+    {
+      "id": "S025",
+      "chapter": 1,
+      "title": "Tingyun's Good Side",
+      "background": "BG_LUOFU_TINGYUN_WALK",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "NARRATOR",
+          "March spots Tingyun and immediately raises her camera."
+        ],
+        [
+          "MARCH",
+          "Tingyun! One quick photo while you're walking!"
+        ],
+        [
+          "TINGYUN",
+          "My, what a lively photographer. Very well, do make it a good one."
+        ],
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "MARCH",
+          "Of course!"
+        ]
+      ],
+      "next": "S026"
+    },
+    {
+      "id": "S026",
+      "chapter": 1,
+      "title": "One More",
+      "background": "BG_LUOFU_TINGYUN_STAND",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "MARCH",
+          "And one standing pose! Perfect!"
+        ],
+        [
+          "SFX",
+          "camera_shutter_multiple"
+        ],
+        [
+          "TINGYUN",
+          "You certainly are thorough. Are you preparing an entire album?"
+        ],
+        [
+          "MARCH",
+          "Obviously! A proper photo collection needs variety."
+        ]
+      ],
+      "next": "S027"
+    },
+    {
+      "id": "S027",
+      "chapter": 1,
+      "title": "An Unexpected Pose",
+      "background": "BG_LUOFU_TINGYUN_FAKE_DEATH",
+      "music": "lustrous moonlight",
+      "lines": [
+        [
+          "SFX",
+          "camera_shutter1"
+        ],
+        [
+          "MARCH",
+          "WHOA—?!"
+        ],
+        [
+          "NARRATOR",
+          "Just as March is about to take another picture, Tingyun's head suddenly snaps back in a dramatic, unexpected motion."
+        ],
+        [
+          "MARCH",
+          "I... I don't think that's a pose you should put in an album."
+        ]
+      ],
+      "next": "END_MARCH_PHOTOGRAPHER"
+    },
+    {
+      "id": "END_MARCH_PHOTOGRAPHER",
+      "type": "ending",
+      "chapter": 1,
+      "title": "The Photographer's Cut",
+      "ending_subtitle": "Not every photo belongs in the album, but every moment makes a memory.",
+      "ending_type": "tingyun's",
+      "LI": "MARCH",
+      "background": "BG_LUOFU_TINGYUN_CENSORED",
+      "music": "lustrous moonlight",
+      "ending_background": "BG_LUOFU_TINGYUN_CENSORED",
+      "lines": [
+        [
+          "SFX",
+          "censor"
+        ],
+        [
+          "NARRATOR",
+          "March quickly slaps a giant censor graphic over the photograph."
+        ],
+        [
+          "MARCH",
+          "Nope! That one's staying out of the album! This is a family-friendly collection!"
+        ],
+        [
+          "TINGYUN",
+          "How considerate of you, Miss March."
+        ],
+        [
+          "MARCH",
+          "And that's a wrap! I think I've taken enough pictures for today."
+        ],
+        [
+          "NARRATOR",
+          "March saves the rest of the photos, making a mental note to be more careful with the camera next time."
+        ]
+      ]
+    },
+    {
+      "id": "S040",
+      "chapter": 1,
+      "title": "Curio Shopping",
+      "background": "BG_GROCERY_SILVER_WOLF",
+      "music": "got a date",
+      "lines": [
+        [
+          "NARRATOR",
+          "Somewhere among the shelves of Curios, Silver Wolf is pushing a shopping cart piled high with strange objects."
+        ],
+        [
+          "SILVER_WOLF",
+          "Let's see... weird cube, suspicious orb, possibly cursed figurine... Yeah, this run is going great."
+        ],
+        [
+          "NARRATOR",
+          "She pauses to inspect another item on the shelf."
+        ]
+      ],
+      "next": "END_SILVER_WOLF"
+    },
+    {
+      "id": "END_SILVER_WOLF",
+      "type": "ending",
+      "chapter": 1,
+      "title": "Side Quest: Shopping",
+      "ending_subtitle": "Every great shopping trip needs a rare drop and a questionable checkout total.",
+      "ending_type": "good",
+      "LI": "SILVER_WOLF",
+      "background": "BG_GROCERY_MARCH",
+      "music": "got a date",
+      "ending_background": "BG_GROCERY_MARCH",
+      "lines": [
+        [
+          "NARRATOR",
+          "March 7th appears beside her, browsing the same shelf."
+        ],
+        [
+          "MARCH",
+          "Silver Wolf? What are you doing here?"
+        ],
+        [
+          "SILVER_WOLF",
+          "Shopping. Obviously."
+        ],
+        [
+          "MARCH",
+          "For all of... that?"
+        ],
+        [
+          "SILVER_WOLF",
+          "They're Curios. Rare drops. You wouldn't understand."
+        ],
+        [
+          "MARCH",
+          "I understand shopping! I just don't understand why you need six of the same suspicious-looking cube."
+        ],
+        [
+          "SILVER_WOLF",
+          "Different stats."
+        ],
+        [
+          "MARCH",
+          "They look identical!"
+        ],
+        [
+          "SILVER_WOLF",
+          "Skill issue."
+        ],
+        [
+          "NARRATOR",
+          "March considers arguing, but the shopping cart is already full. She decides it's safer not to ask what the checkout total will be."
+        ]
+      ]
+    },
+    {
+      "id": "S050",
+      "chapter": 1,
+      "title": "A Convenient Hideout",
+      "background": "BG_BAR_STELLE_FLOOR",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Penacony. Stelle and Caelus's bar is open, although its owners seem to have forgotten that a bar is supposed to serve customers."
+        ],
+        [
+          "STELLE",
+          "I'm on the floor."
+        ],
+        [
+          "CAELUS",
+          "I noticed."
+        ],
+        [
+          "STELLE",
+          "Are you going to help me up?"
+        ],
+        [
+          "CAELUS",
+          "I was waiting to see if this was part of the decor."
+        ],
+        [
+          "NARRATOR",
+          "The two Trailblazers look up as the door opens."
+        ]
+      ],
+      "next": "S051"
+    },
+    {
+      "id": "S051",
+      "chapter": 1,
+      "title": "Pick Your Distraction",
+      "background": "BG_BAR_CLEANING",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "MARCH",
+          "This place looks safe enough. Also, why are you two cleaning?"
+        ],
+        [
+          "STELLE",
+          "We run a bar."
+        ],
+        [
+          "CAELUS",
+          "Allegedly."
+        ],
+        [
+          "NARRATOR",
+          "With the Doomsday Beast still causing trouble elsewhere, the bar's occupants decide to pass the time. There are several things happening around here."
+        ]
+      ],
+      "choices": [
+        {
+          "text": "See what Stelle and Caelus are doing behind the counter.",
+          "next": "S060"
+        },
+        {
+          "text": "Check out the unexpected guests at the bar.",
+          "next": "S070"
+        },
+        {
+          "text": "Find out why Topaz is arguing with the owners.",
+          "next": "S080"
+        },
+        {
+          "text": "Help them make a promotional video for the bar.",
+          "next": "S090"
+        },
+        {
+          "text": "See who's having a rough day at the counter.",
+          "next": "S100"
+        }
+      ]
+    },
+    {
+      "id": "S060",
+      "chapter": 2,
+      "title": "Working Hard",
+      "background": "BG_BAR_CLEANING",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Stelle and Caelus are supposed to be cleaning the bar."
+        ],
+        [
+          "STELLE",
+          "I think we're making excellent progress."
+        ],
+        [
+          "CAELUS",
+          "You've been wiping the same spot for ten minutes."
+        ],
+        [
+          "STELLE",
+          "It's a very dirty spot."
+        ]
+      ],
+      "next": "S061"
+    },
+    {
+      "id": "S061",
+      "chapter": 2,
+      "title": "Service!",
+      "background": "BG_BAR_SLIDE",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "SFX",
+          "counter_whoosh"
+        ],
+        [
+          "NARRATOR",
+          "Caelus suddenly slides across the bar counter on the War-Flaming Lance. Stelle watches, visibly impressed."
+        ],
+        [
+          "STELLE",
+          "Whoa. Do that again."
+        ],
+        [
+          "CAELUS",
+          "I knew you'd appreciate my talents."
+        ]
+      ],
+      "next": "S062"
+    },
+    {
+      "id": "S062",
+      "chapter": 2,
+      "title": "Incoming Clockie",
+      "background": "BG_BAR_CLOCKIE",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "SFX",
+          "ambush"
+        ],
+        [
+          "NARRATOR",
+          "AMBUSH!"
+        ],
+        [
+          "NARRATOR",
+          "Caelus grabs a Clockie figure and launches it toward Stelle."
+        ],
+        [
+          "STELLE",
+          "Huh?"
+        ],
+        [
+          "STELLE",
+          "HEY! We're supposed to be working!"
+        ]
+      ],
+      "next": "S063"
+    },
+    {
+      "id": "S063",
+      "chapter": 2,
+      "title": "A Quiet Drink",
+      "background": "BG_BAR_DRINK_CAES",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Eventually, Stelle returns to making a drink while Caelus rests his head on the counter."
+        ],
+        [
+          "STELLE",
+          "You know, this place could actually be pretty successful if we put in a little effort."
+        ],
+        [
+          "CAELUS",
+          "Mhm. Sounds exhausting."
+        ],
+        [
+          "STELLE",
+          "I'm making you something special."
+        ]
+      ],
+      "next": "END_BAR_OWNERS"
+    },
+    {
+      "id": "END_BAR_OWNERS",
+      "type": "ending",
+      "chapter": 2,
+      "title": "Today's Special",
+      "ending_subtitle": "Some drinks are best left untasted, and some recipes best left unwritten.",
+      "ending_type": "trash",
+      "LI": "STELLE",
+      "background": "BG_BAR_TRASH_DRINK",
+      "music": "stranger than paradise",
+      "ending_background": "BG_BAR_TRASH_DRINK",
+      "lines": [
+        [
+          "SFX",
+          "trash_slop_pour"
+        ],
+        [
+          "NARRATOR",
+          "Stelle's drink-making process takes an unexpected turn. Instead of pouring a normal drink, she begins emptying the contents of a trash can into the glass."
+        ],
+        [
+          "CAELUS",
+          "Zzz..."
+        ],
+        [
+          "STELLE",
+          "There. Freshly prepared."
+        ],
+        [
+          "CAELUS",
+          "That smells... different."
+        ],
+        [
+          "STELLE",
+          "House special."
+        ],
+        [
+          "CAELUS",
+          "I'm suddenly wide awake."
+        ],
+        [
+          "NARRATOR",
+          "The bar's newest signature drink is never added to the menu."
+        ]
+      ]
+    },
+    {
+      "id": "S070",
+      "chapter": 2,
+      "title": "A Familiar Detour",
+      "background": "BG_ACHERON_MAP",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Acheron stands nearby, holding a map and trying to determine where she is."
+        ],
+        [
+          "ACHERON",
+          "This should be the right place... I think."
+        ],
+        [
+          "NARRATOR",
+          "She looks up, noticing someone at the bar."
+        ]
+      ],
+      "next": "S071"
+    },
+    {
+      "id": "S071",
+      "chapter": 2,
+      "title": "A Surprising Guest",
+      "background": "BG_ACHERON_SURPRISED",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "ACHERON",
+          "Oh?"
+        ],
+        [
+          "NARRATOR",
+          "Black Swan is seated at the counter, calmly enjoying a drink."
+        ],
+        [
+          "BLACK_SWAN",
+          "What a pleasant coincidence. I didn't expect to find you here."
+        ],
+        [
+          "ACHERON",
+          "Neither did I."
+        ]
+      ],
+      "next": "S072"
+    },
+    {
+      "id": "S072",
+      "chapter": 2,
+      "title": "A Seat at the Bar",
+      "background": "BG_ACHERON_BLACK_SWAN",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Acheron joins Black Swan at the counter."
+        ],
+        [
+          "BLACK_SWAN",
+          "Would you care for a drink?"
+        ],
+        [
+          "ACHERON",
+          "That sounds nice. Though I should warn you, I sometimes lose track of where I'm going."
+        ],
+        [
+          "BLACK_SWAN",
+          "Then perhaps it's fortunate you found your way here."
+        ]
+      ],
+      "next": "END_ACHERON"
+    },
+    {
+      "id": "END_ACHERON",
+      "type": "ending",
+      "chapter": 2,
+      "title": "A Drink to Remember",
+      "ending_subtitle": "Sometimes the best moments are the ones found when you least expect them.",
+      "ending_type": "good",
+      "LI": "ACHERON",
+      "background": "BG_ACHERON_GLASS",
+      "music": "stranger than paradise",
+      "ending_background": "BG_ACHERON_GLASS",
+      "lines": [
+        [
+          "NARRATOR",
+          "After a while, Acheron lifts her glass and gazes through it. Within the drink, her otherworldly form seems to shimmer."
+        ],
+        [
+          "BLACK_SWAN",
+          "An unusual reflection."
+        ],
+        [
+          "ACHERON",
+          "Is it? I hadn't noticed."
+        ],
+        [
+          "BLACK_SWAN",
+          "I suspect there are many things you don't notice."
+        ],
+        [
+          "ACHERON",
+          "Perhaps. But this drink is quite good."
+        ],
+        [
+          "NARRATOR",
+          "Black Swan watches with a faint smile as the two enjoy a quiet moment at the bar."
+        ]
+      ]
+    },
+    {
+      "id": "S080",
+      "chapter": 2,
+      "title": "A Drink for Jade",
+      "background": "BG_TOPAZ_JADE_DRINK",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Stelle is pouring a drink for Jade, who sits peacefully at the bar."
+        ],
+        [
+          "JADE",
+          "Thank you. You have a rather... unconventional establishment."
+        ],
+        [
+          "STELLE",
+          "We prefer the term memorable."
+        ],
+        [
+          "NARRATOR",
+          "Behind them, Caelus and Topaz appear to be having a disagreement."
+        ]
+      ],
+      "next": "S081"
+    },
+    {
+      "id": "S081",
+      "chapter": 2,
+      "title": "A Dispute",
+      "background": "BG_TOPAZ_ARGUMENT",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "CAELUS",
+          "We already explained the situation!"
+        ],
+        [
+          "TOPAZ",
+          "And I already explained the consequences."
+        ],
+        [
+          "STELLE",
+          "Should I... get someone?"
+        ],
+        [
+          "JADE",
+          "Let's hear her out."
+        ]
+      ],
+      "next": "S082"
+    },
+    {
+      "id": "S082",
+      "chapter": 2,
+      "title": "Official Notice",
+      "background": "BG_TOPAZ_NOTICE",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "SFX",
+          "paper_shove"
+        ],
+        [
+          "TOPAZ",
+          "Failure to retrieve your liquor license will result in prompt arrest and detainment."
+        ],
+        [
+          "CAELUS",
+          "You can't just arrest a bar!"
+        ],
+        [
+          "TOPAZ",
+          "I can if the paperwork says so."
+        ],
+        [
+          "STELLE",
+          "We have paperwork?"
+        ]
+      ],
+      "next": "S083"
+    },
+    {
+      "id": "S083",
+      "chapter": 2,
+      "title": "Cornered",
+      "background": "BG_TOPAZ_COWER",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Stelle and Caelus immediately look much less confident."
+        ],
+        [
+          "CAELUS",
+          "Maybe we should have read the paperwork."
+        ],
+        [
+          "STELLE",
+          "Maybe we should have had paperwork."
+        ],
+        [
+          "TOPAZ",
+          "I'm glad we're making progress."
+        ]
+      ],
+      "next": "S084"
+    },
+    {
+      "id": "S084",
+      "chapter": 2,
+      "title": "Debt Collection",
+      "background": "BG_TOPAZ_LASSO",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Topaz moves in, lassoing Caelus while stepping on his head. Stelle looks on in panic as Jade continues enjoying her drink."
+        ],
+        [
+          "CAELUS",
+          "HEY! Watch the hair!"
+        ],
+        [
+          "STELLE",
+          "Jade? A little help?"
+        ],
+        [
+          "JADE",
+          "My, what a lively establishment."
+        ]
+      ],
+      "next": "S085"
+    },
+    {
+      "id": "S085",
+      "chapter": 2,
+      "title": "A Calm Intervention",
+      "background": "BG_TOPAZ_JADE_INTERVENE",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Jade finally sets down her glass and intervenes. Stelle and Caelus immediately take shelter behind her."
+        ],
+        [
+          "JADE",
+          "Topaz, perhaps we can resolve this without further theatrics."
+        ],
+        [
+          "TOPAZ",
+          "I'm listening."
+        ],
+        [
+          "JADE",
+          "Excellent. Then let's discuss the matter calmly."
+        ],
+        [
+          "STELLE",
+          "Thank you, Jade."
+        ],
+        [
+          "CAELUS",
+          "Please don't move."
+        ]
+      ],
+      "next": "S086"
+    },
+    {
+      "id": "S086",
+      "chapter": 2,
+      "title": "A Peace Offering",
+      "background": "BG_TOPAZ_DRINK_OFFER",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Caelus cautiously holds out a drink toward Topaz."
+        ],
+        [
+          "CAELUS",
+          "Drink?"
+        ],
+        [
+          "TOPAZ",
+          "Is this an attempt to bribe me?"
+        ],
+        [
+          "CAELUS",
+          "It's a hospitality gesture."
+        ]
+      ],
+      "next": "END_TOPAZ"
+    },
+    {
+      "id": "END_TOPAZ",
+      "type": "ending",
+      "chapter": 2,
+      "title": "License to Chill",
+      "ending_subtitle": "The bar is still standing, the paperwork is pending, and business goes on.",
+      "ending_type": "good",
+      "LI": "TOPAZ",
+      "background": "BG_TOPAZ_SIGH",
+      "ending_background": "BG_TOPAZ_JADE_INTERVENE",
+      "music": "stranger than paradise",
+      "lines": [
+        [
+          "NARRATOR",
+          "Topaz looks at the drink, then at the two bar owners hiding behind Jade. She lets out a long sigh."
+        ],
+        [
+          "TOPAZ",
+          "I'll review the situation. But you two need to get your paperwork in order."
+        ],
+        [
+          "STELLE",
+          "Absolutely."
+        ],
+        [
+          "CAELUS",
+          "Immediately."
+        ],
+        [
+          "JADE",
+          "There. Was that so difficult?"
+        ],
+        [
+          "TOPAZ",
+          "You have no idea."
+        ],
+        [
+          "NARRATOR",
+          "The bar survives another day. Its owners make no promises about the paperwork."
+        ]
+      ]
+    },
+    {
+      "id": "S090",
+      "chapter": 2,
+      "title": "A Promotional Opportunity",
+      "background": "BG_PROMO_AVENTURINE",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Stelle and Caelus decide to make a promotional video for their bar, featuring familiar faces who have visited."
+        ],
+        [
+          "SFX",
+          "record"
+        ],
+        [
+          "STELLE",
+          "First up: Aventurine! Hold that drink and look natural."
+        ],
+        [
+          "AVENTURINE",
+          "Natural? I can do better than natural. I can do captivating."
+        ],
+        [
+          "CAELUS",
+          "Just don't gamble with the camera budget."
+        ],
+        [
+          "PHOTO",
+          "PROMO_AVENTURINE"
+        ]
+      ],
+      "next": "S091"
+    },
+    {
+      "id": "S091",
+      "chapter": 2,
+      "title": "A Scholarly Appearance",
+      "background": "BG_PROMO_RATIO",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Dr. Ratio is next, standing in a thoughtful pose."
+        ],
+        [
+          "SFX",
+          "record"
+        ],
+        [
+          "DR_RATIO",
+          "I was under the impression this was a serious promotional project."
+        ],
+        [
+          "STELLE",
+          "It is!"
+        ],
+        [
+          "NARRATOR",
+          "Unfortunately, Stelle and Caelus have become distracted by the stone statue head and leg."
+        ],
+        [
+          "CAELUS",
+          "Look. It's you."
+        ],
+        [
+          "DR_RATIO",
+          "I am surrounded by idiots."
+        ],
+        [
+          "PHOTO",
+          "PROMO_RATIO"
+        ]
+      ],
+      "next": "S092"
+    },
+    {
+      "id": "S092",
+      "chapter": 2,
+      "title": "Musical Guests",
+      "background": "BG_PROMO_SINGING",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "SFX",
+          "record"
+        ],
+        [
+          "NARRATOR",
+          "Boothill and Rappa arrive with microphones and begin singing."
+        ],
+        [
+          "SFX",
+          "mic_feedback"
+        ],
+        [
+          "BOOTHILL",
+          "All right, partner! Let's give 'em a performance!"
+        ],
+        [
+          "RAPPA",
+          "A lyrical assault of the highest calibre!"
+        ],
+        [
+          "SFX",
+          "record_off"
+        ],
+        [
+          "STELLE",
+          "Wait, we can sing too!"
+        ],
+        [
+          "CAELUS",
+          "This is going to be great."
+        ],
+        [
+          "PHOTO",
+          "PROMO_SINGING"
+        ]
+      ],
+      "next": "S093"
+    },
+    {
+      "id": "S093",
+      "chapter": 2,
+      "title": "The Sound of Silence",
+      "background": "BG_PROMO_SINGING_REACTION",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "SFX",
+          "glass_crack"
+        ],
+        [
+          "NARRATOR",
+          "Stelle and Caelus join in. Their singing is so terrible that Rappa's ears begin to bleed and Boothill's glass cracks."
+        ],
+        [
+          "RAPPA",
+          "The rhythm... it is attacking my very soul!"
+        ],
+        [
+          "BOOTHILL",
+          "I reckon I'd rather take a bullet!"
+        ],
+        [
+          "STELLE",
+          "I thought we sounded pretty good."
+        ],
+        [
+          "CAELUS",
+          "The audience just isn't ready."
+        ]
+      ],
+      "next": "S094"
+    },
+    {
+      "id": "S094",
+      "chapter": 2,
+      "title": "More Customers",
+      "background": "BG_PROMO_GALLAGHER_MISHA",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Gallagher and Misha make an appearance in the promotional footage."
+        ],
+        [
+          "SFX",
+          "record"
+        ],
+        [
+          "GALLAGHER",
+          "You two filming an advertisement?"
+        ],
+        [
+          "MISHA",
+          "The bar looks nice on camera!"
+        ],
+        [
+          "STELLE",
+          "Thank you! That's the first positive review we've had today."
+        ],
+        [
+          "PHOTO",
+          "PROMO_GALLAGHER_MISHA"
+        ]
+      ],
+      "next": "END_BAR_PROMO"
+    },
+    {
+      "id": "END_BAR_PROMO",
+      "type": "ending",
+      "chapter": 2,
+      "title": "Five-Star Establishment",
+      "ending_subtitle": "The promo is complete, but whether anyone actually visits is another story.",
+      "ending_type": "good",
+      "LI": "STELLE",
+      "background": "BG_PROMO_FIREFLY",
+      "music": "nobility of time",
+      "ending_background": "BG_PROMO_FIREFLY",
+      "lines": [
+        [
+          "NARRATOR",
+          "Firefly stops by for a visit. Stelle, apparently determined to make the best possible impression, chugs a drink in one go."
+        ],
+        [
+          "FIREFLY",
+          "Oh! You don't have to do that just because I'm here."
+        ],
+        [
+          "CAELUS",
+          "She's demonstrating our excellent customer service."
+        ],
+        [
+          "STELLE",
+          "Exactly. Five stars."
+        ],
+        [
+          "NARRATOR",
+          "The promotional video is finally complete. Whether it will attract customers or scare them away remains to be seen."
+        ]
+      ]
+    },
+    {
+      "id": "S100",
+      "chapter": 2,
+      "title": "A Difficult Evening",
+      "background": "BG_SUNDAY_DRINK",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Sunday sits at the bar with a drink, looking thoroughly miserable."
+        ],
+        [
+          "SUNDAY",
+          "I had hoped... that I might see Robin again."
+        ],
+        [
+          "STELLE",
+          "Oh. That's rough."
+        ],
+        [
+          "CAELUS",
+          "Want to talk about it?"
+        ],
+        [
+          "SUNDAY",
+          "I don't believe there's much to say."
+        ]
+      ],
+      "next": "S101"
+    },
+    {
+      "id": "S101",
+      "chapter": 2,
+      "title": "Bottoms Up",
+      "background": "BG_SUNDAY_CHUG",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Sunday downs the drink in one go. Stelle and Caelus watch with a mixture of sympathy and disbelief."
+        ],
+        [
+          "STELLE",
+          "Wow. He really needed that."
+        ],
+        [
+          "CAELUS",
+          "Should we get him another?"
+        ],
+        [
+          "SUNDAY",
+          "Please."
+        ]
+      ],
+      "next": "S102"
+    },
+    {
+      "id": "S102",
+      "chapter": 2,
+      "title": "An Empty Glass",
+      "background": "BG_SUNDAY_EMPTY",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Sunday grows even more despondent when he realizes his glass is empty. Behind him, Stelle and Caelus have somehow started goofing around with their weapons."
+        ],
+        [
+          "SUNDAY",
+          "Even the drink is gone..."
+        ],
+        [
+          "STELLE",
+          "Should we maybe stop doing that?"
+        ],
+        [
+          "CAELUS",
+          "Probably."
+        ],
+        [
+          "SUNDAY",
+          "I miss my sister."
+        ],
+        [
+          "PHOTO",
+          "SUNDAY_EMPTY"
+        ]
+      ],
+      "next": "S103"
+    },
+    {
+      "id": "S103",
+      "chapter": 2,
+      "title": "Closing Time",
+      "background": "BG_SUNDAY_ASLEEP",
+      "music": "nobility of time",
+      "lines": [
+        [
+          "NARRATOR",
+          "Eventually, Sunday cries so much that a small puddle has formed on the counter. He has fallen asleep beside his empty glass."
+        ],
+        [
+          "STELLE",
+          "Is he... okay?"
+        ],
+        [
+          "CAELUS",
+          "I think he's finally sleeping."
+        ],
+        [
+          "STELLE",
+          "Let's not wake him."
+        ]
+      ],
+      "next": "END_SUNDAY"
+    },
+    {
+      "id": "END_SUNDAY",
+      "type": "ending",
+      "chapter": 2,
+      "title": "On the House",
+      "ending_subtitle": "Even the quietest gestures can leave the warmest memories.",
+      "ending_type": "bittersweet",
+      "LI": "ROBIN",
+      "background": "BG_SUNDAY_ROBIN",
+      "music": "if i can stop one heart from breaking encore",
+      "ending_background": "BG_ROBIN_BIRD",
+      "lines": [
+        [
+          "NARRATOR",
+          "While Sunday sleeps, Robin quietly appears behind him and places money on the counter to pay for his drink."
+        ],
+        [
+          "ROBIN",
+          "Thank you for looking after him."
+        ],
+        [
+          "STELLE",
+          "Of course. He's been having a difficult night."
+        ],
+        [
+          "CAELUS",
+          "We'll make sure he gets somewhere safe."
+        ],
+        [
+          "NARRATOR",
+          "Robin gives them a grateful smile before leaving. Sunday sleeps on, unaware that his sister stopped by."
+        ],
+        [
+          "NARRATOR",
+          "For once, the bar owners decide not to charge for the cleanup."
+        ]
+      ]
+    }
+  ],
+  "implementation_notes": {
+    "title_and_saves": "The game uses a unique save_prefix. There is no player-name variable because the player does not need to be named.",
+    "variables": "No variables are used. All routes and endings are selected directly through choices.",
+    "dialogue_and_sprites": "All dialogue lines use [speaker_id, text]. No character expressions, animations, or sprite assets are used. The backgrounds already depict the characters.",
+    "scene_flow_and_dead_ends": "Every scene ID is unique. Every non-ending scene has a valid next scene or choices. Every ending scene ends the route.",
+    "ending_scenes": "The LI field is used only to group selected character-focused endings in the existing Endings Gallery. It does not imply romance or affection mechanics.",
+    "character_roles_and_endings": "Characters with role LI are gallery categories only. Their stories are friendship-focused and contain no romance routes. Ending scenes include LI matching a character ID with role LI.",
+    "assets": "Background filenames are listed in game.assets.backgrounds. Character sprites and expressions are intentionally omitted. No ending_background fields are used, so the engine's normal ending-screen background fallback applies.",
+    "branching": "The opening game show leads to four main choices. The Penacony bar route has five additional scenario choices. No route depends on hidden variables or affection scores."
+  }
+}
